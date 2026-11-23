@@ -36,9 +36,9 @@ Tap **Options** in the library to change how it looks.
 
 **Sort** orders the list by title, last read, latest chapter, unread count, total chapters or date added. Tap the chosen order again to reverse it.
 
-**Display** chooses a layout (compact grid, comfortable grid, or covers only) and which badges covers wear: unread chapters, downloaded chapters, and the **Continue Reading** button. **Category Counts** shows how many titles each category holds.
+**Display** chooses which badges covers wear: unread chapters, downloaded chapters, and the **Continue Reading** button. **Category Counts** shows how many titles each category holds.
 
-Sorting and filters can be set for every category at once. The number of columns, which applies to covers everywhere in the app, is in **Settings → Appearance**.
+Sorting and filters can be set for every category at once. The layout and size of covers, which apply everywhere in the app, are in [Settings → Appearance](/guide/appearance/#covers).
 
 ## Now reading
 
