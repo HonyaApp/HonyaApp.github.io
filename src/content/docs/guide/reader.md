@@ -1,9 +1,9 @@
 ---
 title: The reader
-description: Reading modes, page layout, cropping, backgrounds, per-title settings and page bookmarks.
+description: Reading modes, page layout, tap zones, cropping, backgrounds, night reading, per-title settings and page bookmarks.
 ---
 
-Tap a chapter to open it. Tap the middle of the screen to show or hide the controls, and the edges to turn pages. The controls have the chapter list, a page slider with thumbnails, the previous and next chapters, and **Reader Settings**.
+Tap a chapter to open it. Tap the middle of the screen to show or hide the controls, and the edges to turn pages (see [Tap zones](#tap-zones) to change which). The controls have the chapter list, a page slider with thumbnails, the previous and next chapters, and **Reader Settings**.
 
 When you finish a chapter, the next one follows on. Reading progress is saved as you go, page by page.
 
@@ -34,11 +34,28 @@ In the paged modes, **Page Layout** chooses how many pages you see:
 
 If two-page spreads come out split across the wrong pair, turn on **Shift Pages by One** to move every pair along by a page. If the two halves come out on the wrong sides, turn on **Swap Facing Pages** to swap the pages on each screen. Facing pages have a thin gap between them; turn off **Gap Between Pages** to have them meet.
 
+## Tap zones
+
+In the paged modes, tap zones decide where taps turn the page:
+
+- **Thirds**: the left and right thirds turn the page, and the middle shows the controls. With two pages on screen, the turning edges are narrower.
+- **L-Shape**: the top and one side go back, the bottom and the other side go forward, and the middle shows the controls. It suits one hand.
+- **Edges**: either side goes forward, and the bottom middle goes back.
+- **Off**: taps only show the controls, and you swipe to turn.
+
+Reading right to left, the sides swap over. **Invert Taps** swaps forward and back. In vertical scroll, a tap shows the controls.
+
+Choose them in **Settings → Reader → Tap Zones**, where a sample page in the reader shows the zones: solid turns to the next page, faint to the previous one, and the rest shows the controls. They're also in **Reader Settings** while reading, where the zones show over the page for a moment after you change them. They apply to every title.
+
 ## Display
 
 - **Crop Borders** trims the white or black margins around scanned pages, so the art fills more of the screen.
-- **Background** is black, gray or white, for the space around pages.
+- **Background** is black, gray, white or **Custom**, a colour you pick with **Custom Colour**, for the space around pages.
 - **Keep Screen On** stops the screen dimming while you read. It applies to every title.
+
+## Night reading
+
+**Warm**, **Sepia** and **Grayscale** tint the pages, and **Invert** turns white pages black. **Dim** darkens the pages further than the screen's lowest brightness. Choose them in **Settings → Reader → Night Reading**, where sample pages in the reader show each choice as you pick it, or in **Reader Settings** while reading. They apply to every title. Turn on **Only in Dark Mode** to keep them off while Honya is light: with **Mode** on **System** in [Appearance](/guide/appearance/), they come on with your device's dark mode, at sunset if it's set to switch automatically.
 
 ## Settings for one title
 

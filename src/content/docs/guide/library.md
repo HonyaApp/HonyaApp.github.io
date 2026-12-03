@@ -55,7 +55,7 @@ It leaves out titles in [History's excluded categories](/guide/history-and-incog
 A title's page has its details, chapters and everything you can do with it:
 
 - **Chapters** can be sorted by source order, chapter number, upload date or name, and filtered to read, downloaded or bookmarked chapters. **Chapter Numbers as Titles** shows "Chapter 12" in place of each chapter's own name.
-- Swipe a chapter to mark it read, bookmark it, download it, or mark every chapter before it read or unread.
+- Swipe a chapter right to mark it read or bookmark it, or left to download it or delete its download. **Settings → Library → Chapter Swipes** sets the two buttons each direction shows, here and in Updates: **Mark as Read**, **Bookmark**, **Download** or **Off**. Swiping all the way across does the first. Touch and hold a chapter to bookmark it, or to mark every chapter before it read or unread.
 - **Notes** keep anything you want to remember about a title. They travel with it through backups and migration.
 - **Page bookmarks** you save in the reader are listed on the title's page.
 - **Open in WebView** shows the title on its source's site, where you can sign in or solve a check the site asks for.

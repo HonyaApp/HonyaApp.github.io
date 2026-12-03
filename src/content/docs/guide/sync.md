@@ -23,7 +23,7 @@ Downloads can sync too, but that's a separate choice on each device, because the
 - Chapter lists, which each device fetches from the source
 - Checking for new chapters, so each device keeps its own update schedule
 - The iCloud Sync settings themselves
-- Cover size
+- Light or dark mode, cover layout and size, how title pages look, and the tabs
 - Incognito mode and [App Lock](/guide/history-and-incognito/#app-lock)
 - Your MyAnimeList sign-in, so sign in on each device you want to update your list from
 
